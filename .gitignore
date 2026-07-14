@@ -89,3 +89,7 @@ Private/
 
 # Local history
 .specstory/
+
+# B2BEM FSBH build workspace
+_build/fsbh/node_modules/
+_build/fsbh/_render/
